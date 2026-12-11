@@ -38,8 +38,7 @@ public class User {
 
     @Column(length = 20)
     private String phoneNumber;
-
-    @Column(length = 255)
+    
     private String imageUrl;
 
     @Column(nullable = false, length = 20)
