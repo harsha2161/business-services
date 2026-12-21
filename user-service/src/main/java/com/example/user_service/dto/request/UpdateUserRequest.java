@@ -6,24 +6,24 @@ import jakarta.validation.constraints.Size;
 import lombok.Builder;
 
 @Builder
-public record UpdateUserRequest(
+public class UpdateUserRequest{
 
         @Size(min = 3, max = 50, message = "Username must be between 3 and 50 characters")
-        String username,
+        String username;
 
         @Size(max = 50, message = "First name cannot exceed 50 characters")
-        String firstName,
+        String firstName;
 
         @Size(max = 50, message = "Last name cannot exceed 50 characters")
-        String lastName,
+        String lastName;
 
         @Email(message = "Invalid email address")
         @Size(max = 100, message = "Email cannot exceed 100 characters")
-        String email,
+        String email;
 
         @Size(max = 20, message = "Phone number cannot exceed 20 characters")
-        String phoneNumber,
+        String phoneNumber;
 
-        String imageUrl
+        String imageUrl;
 
-) {}
+}

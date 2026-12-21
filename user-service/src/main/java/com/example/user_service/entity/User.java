@@ -38,12 +38,12 @@ public class User {
 
     @Column(length = 20)
     private String phoneNumber;
-    
+
     private String imageUrl;
 
-    @Column(nullable = false, length = 20)
+    @Column(nullable = false)
     @Builder.Default
-    private Role role = Role.CUSTOMER;
+    private  Role role = Role.CUSTOMER;
 
     @Column(nullable = false)
     @Builder.Default
